@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#150d20"/><circle cx="256" cy="256" r="170" fill="#ff8a1f" stroke="#4a1d05" stroke-width="18"/><path d="M256 86v340M86 256h340M150 132c60 50 60 198 0 248M362 132c-60 50-60 198 0 248" fill="none" stroke="#4a1d05" stroke-width="14"/><circle cx="400" cy="112" r="44" fill="#5dff8a"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b2a8c"/><stop offset="1" stop-color="#140b22"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5dff8a" stop-opacity=".75"/><stop offset=".6" stop-color="#2fbf5b" stop-opacity=".25"/><stop offset="1" stop-color="#2fbf5b" stop-opacity="0"/></radialGradient>
+<radialGradient id="ball" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#ffc07a"/><stop offset=".5" stop-color="#ff8a1f"/><stop offset="1" stop-color="#b8500a"/></radialGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9ffd9"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="110" fill="url(#bg)"/>
+<g opacity=".18" fill="#ffffff"><rect x="40" y="380" width="432" height="10" rx="5"/><path d="M60 512 L200 300 L312 300 L452 512 Z" fill="none" stroke="#fff" stroke-width="10"/></g>
+<circle cx="276" cy="214" r="190" fill="url(#gl)"/>
+<g stroke-linecap="round" stroke-width="22">
+<line x1="40" y1="150" x2="130" y2="150" stroke="#5dff8a"/><line x1="22" y1="214" x2="120" y2="214" stroke="#ffffff"/><line x1="52" y1="278" x2="130" y2="278" stroke="#5dff8a"/>
+</g>
+<circle cx="276" cy="214" r="128" fill="url(#ball)" stroke="#3d1503" stroke-width="12"/>
+<g fill="none" stroke="#3d1503" stroke-width="10" stroke-linecap="round">
+<path d="M276 86v256"/><path d="M148 214h256"/><path d="M186 124c44 40 44 140 0 180"/><path d="M366 124c-44 40-44 140 0 180"/>
+</g>
+<ellipse cx="236" cy="152" rx="40" ry="20" fill="#fff" opacity=".35" transform="rotate(-30 236 152)"/>
+<circle cx="276" cy="214" r="146" fill="none" stroke="#5dff8a" stroke-width="10" stroke-dasharray="60 26" opacity=".9"/>
+<g transform="translate(256 438)" text-anchor="middle" font-family="Impact, 'Anton', 'Arial Black', sans-serif" font-weight="900">
+<text y="6" font-size="96" fill="#0c3d1e" letter-spacing="2">GREEN</text>
+<text y="0" font-size="96" fill="url(#txt)" stroke="#2fbf5b" stroke-width="3" letter-spacing="2">GREEN</text>
+</g>
+<rect x="356" y="26" width="120" height="44" rx="22" fill="#ff4fd8"/><text x="416" y="58" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="30" fill="#fff">1V1</text>
+</svg>
